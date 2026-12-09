@@ -43,4 +43,4 @@ Mohammadtaha Shariati
 
 ## Screenshot
 
-![Persian Calendar Screenshot](assets/screenshot.png)
+![Persian Calendar Screenshot](screenshot.png)
