@@ -23,7 +23,7 @@ A desktop calendar application developed with Python and Tkinter.
 Install the required dependencies:
 
 ```bash
-pip install jdatetime hijridate
+pip install -r requirements.txt
 ```
 
 ## Usage
