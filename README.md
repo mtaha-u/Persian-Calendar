@@ -39,3 +39,8 @@ You can also use the standalone Windows executable included in this repository.
 ## Author
 
 Mohammadtaha Shariati
+
+
+## Screenshot
+
+![Persian Calendar Screenshot](assets/screenshot.png)
